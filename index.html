@@ -104,7 +104,7 @@
 
   <main id="list"></main>
 
-  <p class="snapshot-note">此為唯讀分享快照，資料更新於 2026-11-03（台北時間）。這份清單會持續維護，若需要最新版本歡迎跟提供連結的人索取。</p>
+  <p class="snapshot-note">此為唯讀分享快照，資料更新於 2026-12-06（台北時間）。這份清單會持續維護，若需要最新版本歡迎跟提供連結的人索取。</p>
 </div>
 
 <script>
@@ -112,32 +112,28 @@
   "use strict";
 
   var EVENTS = [
-    {"name":"SiGMA North America 2026","dateStart":"2026-09-01","dateEnd":"2026-09-03","location":"Mexico City, Mexico","url":"https://sigma.world/summits/north-america/","flagship":false,"confirmed":true},
-    {"name":"Affiliate World Americas (Cancún) 2026","dateStart":"2026-09-07","dateEnd":"2026-09-08","location":"Cancún, Mexico","url":"https://affiliateworldconferences.com/americas","flagship":false,"confirmed":true},
-    {"name":"G2E（Global Gaming Expo）Las Vegas 2026","dateStart":"2026-09-28","dateEnd":"2026-10-01","location":"Las Vegas, USA","url":"https://www.globalgamingexpo.com/","flagship":true,"confirmed":true},
-    {"name":"SBC Summit Lisbon 2026","dateStart":"2026-09-29","dateEnd":"2026-10-01","location":"Lisbon, Portugal","url":"https://sbcevents.com/sbc-summit/","flagship":true,"confirmed":true},
-    {"name":"SiGMA World Rome 2026","dateStart":"2026-11-02","dateEnd":"2026-11-05","location":"Rome, Italy","url":"https://sigma.world/summits/world/","flagship":true,"confirmed":true,"note":"首次移師義大利，SiGMA 全球歐洲旗艦展"},
-    {"name":"SiGMA South Asia","dateStart":"2026-11-30","dateEnd":"2026-12-02","location":"Colombo, Sri Lanka (Cinnamon Life at City of Dreams)","url":"https://sigma.world/summits/south-asia/","flagship":false,"confirmed":true},
-    {"name":"Affiliate World Asia 2026","dateStart":"2026-12-09","dateEnd":"2026-12-10","location":"Bangkok, Thailand (Centara Grand & Bangkok Convention Centre, CentralWorld)","url":"https://affiliateworldconferences.com/asia","flagship":false,"confirmed":true},
-    {"name":"ICE Barcelona 2027","dateStart":"2027-01-18","dateEnd":"2027-01-20","location":"Barcelona, Spain","url":"https://www.icegaming.com/","flagship":true,"confirmed":true,"note":"全球最大 iGaming 旗艦展"},
-    {"name":"iGB Affiliate Barcelona 2027","dateStart":"2027-01-19","dateEnd":"2027-01-20","location":"Barcelona, Spain","url":"https://barcelona.igbaffiliate.com/","flagship":true,"confirmed":true},
-    {"name":"SiGMA Africa 2027","dateStart":"2027-02-15","dateEnd":"2027-02-17","location":"Cape Town, South Africa","url":"https://sigma.world/summits/africa/","flagship":false,"confirmed":true},
-    {"name":"SBC Summit Rio 2027","dateStart":"2027-03-02","dateEnd":"2027-03-04","location":"Rio de Janeiro, Brazil","url":"https://sbcevents.com/sbc-summit-rio/","flagship":true,"confirmed":true},
-    {"name":"Global Game Connect (GGC) 2027","dateStart":"2027-03-24","dateEnd":"2027-03-25","location":"Colombo, Sri Lanka (Cinnamon Life)","url":"https://ggcgame.com/zh-tw","flagship":false,"confirmed":true,"note":"每年只辦一場（3月），12月的斯里蘭卡場次是另一個活動 SiGMA South Asia，不是 GGC"},
-    {"name":"BiS SiGMA South America 2027","dateStart":"2027-04-05","dateEnd":"2027-04-08","location":"São Paulo, Brazil","url":"https://sigma.world/summits/south-america/","flagship":false,"confirmed":true},
-    {"name":"SBC Summit Europe 2027（原 SBC Summit Malta）","dateStart":"2027-04-19","dateEnd":"2027-04-21","location":"Amsterdam, Netherlands (RAI Amsterdam)","url":"https://sbcevents.com/sbc-summit-europe/","flagship":true,"confirmed":true,"note":"2027 起由 SBC Summit Malta 改名並移師阿姆斯特丹"},
-    {"name":"SiGMA Europe Malta 2027","dateStart":"2027-05-03","dateEnd":"2027-05-05","location":"Ta' Qali, Malta (MFCC)","url":"https://sigma.world/summits/europe/","flagship":false,"confirmed":true,"note":"與 SBC Summit Europe（阿姆斯特丹）是兩個不同活動"},
-    {"name":"G2E Asia 2027","dateStart":"2027-05-18","dateEnd":"2027-05-20","location":"Macau","url":"https://www.g2easia.com/","flagship":true,"confirmed":true},
-    {"name":"SiGMA Asia 2027","dateStart":"2027-06-01","dateEnd":null,"dateLabel":"6月（確切日期待公布）","location":"Manila, Philippines","url":"https://sigma.world/summits/asia/","flagship":false,"confirmed":false},
-    {"name":"SBC Summit Canada 2027","dateStart":"2027-06-15","dateEnd":"2027-06-17","location":"Toronto, Canada (Metro Toronto Convention Centre)","url":"https://sbcevents.com/sbc-summit-canada/","flagship":false,"confirmed":true},
-    {"name":"Affiliate World Europe 2027","dateStart":"2027-07-01","dateEnd":null,"dateLabel":"7月（確切日期待公布）","location":"地點待公布（2026 年於布達佩斯）","url":"https://affiliateworldconferences.com/europe","flagship":false,"confirmed":false},
-    {"name":"iGB L!VE London 2027","dateStart":"2027-07-07","dateEnd":"2027-07-08","location":"London, UK","url":"https://www.igblive.com/","flagship":true,"confirmed":true},
-    {"name":"SBC Summit Americas 2027","dateStart":"2027-09-01","dateEnd":null,"dateLabel":"9月（確切日期待公布）","location":"Fort Lauderdale, Florida, USA","url":"https://sbcevents.com/sbc-summit-americas/","flagship":false,"confirmed":false},
-    {"name":"SiGMA North America 2027","dateStart":"2027-09-01","dateEnd":null,"dateLabel":"9月（確切日期待公布）","location":"Mexico City, Mexico","url":"https://sigma.world/summits/north-america/","flagship":false,"confirmed":false},
-    {"name":"SBC Summit 2027（全球旗艦展）","dateStart":"2027-09-21","dateEnd":"2027-09-23","location":"Lisbon, Portugal","url":"https://sbcevents.com/sbc-summit/","flagship":true,"confirmed":true},
-    {"name":"G2E 2027 Las Vegas","dateStart":"2027-09-27","dateEnd":"2027-09-30","location":"Las Vegas, USA","url":"https://www.globalgamingexpo.com/","flagship":true,"confirmed":true},
-    {"name":"SiGMA World（歐洲旗艦展）2027","dateStart":"2027-10-01","dateEnd":null,"dateLabel":"10-11月（確切日期待公布）","location":"地點待公布","url":"https://sigma.world/summits/world/","flagship":true,"confirmed":false},
-    {"name":"SiGMA South Asia 2027","dateStart":"2027-11-29","dateEnd":null,"dateLabel":"11-12月（確切日期待官網公布）","location":"Colombo, Sri Lanka","url":"https://sigma.world/summits/south-asia/","flagship":false,"confirmed":false,"note":"2027 年度尚未正式公布，比照往例（2026 場次為 11/30–12/2）預估"}
+    {"name": "SiGMA South Asia", "dateStart": "2026-11-30", "dateEnd": "2026-12-02", "location": "Colombo, Sri Lanka (Cinnamon Life at City of Dreams)", "url": "https://sigma.world/summits/south-asia/", "flagship": false, "confirmed": true},
+    {"name": "Affiliate World Asia 2026", "dateStart": "2026-12-09", "dateEnd": "2026-12-10", "location": "Bangkok, Thailand (Centara Grand & Bangkok Convention Centre, CentralWorld)", "url": "https://affiliateworldconferences.com/asia", "flagship": false, "confirmed": true},
+    {"name": "ICE Barcelona 2027", "dateStart": "2027-01-18", "dateEnd": "2027-01-20", "location": "Barcelona, Spain", "url": "https://www.icegaming.com/", "flagship": true, "confirmed": true, "note": "全球最大 iGaming 旗艦展"},
+    {"name": "iGB Affiliate Barcelona 2027", "dateStart": "2027-01-19", "dateEnd": "2027-01-20", "location": "Barcelona, Spain", "url": "https://barcelona.igbaffiliate.com/", "flagship": true, "confirmed": true},
+    {"name": "SiGMA Africa 2027", "dateStart": "2027-02-15", "dateEnd": "2027-02-17", "location": "Cape Town, South Africa", "url": "https://sigma.world/summits/africa/", "flagship": false, "confirmed": true},
+    {"name": "Affiliate World Dubai 2027", "dateStart": "2027-03-01", "dateEnd": null, "dateLabel": "2027 年春季（確切日期待公布）", "location": "Dubai, UAE (Dubai World Trade Centre)", "url": "https://affiliateworldconferences.com/dubai", "flagship": false, "confirmed": false, "note": "原定 2026 年 3 月場次延期至 2027 年春季，確切日期官網尚未公布"},
+    {"name": "SBC Summit Rio 2027", "dateStart": "2027-03-02", "dateEnd": "2027-03-04", "location": "Rio de Janeiro, Brazil", "url": "https://sbcevents.com/sbc-summit-rio/", "flagship": true, "confirmed": true},
+    {"name": "Global Game Connect (GGC) 2027", "dateStart": "2027-03-24", "dateEnd": "2027-03-25", "location": "Colombo, Sri Lanka (Cinnamon Life)", "url": "https://ggcgame.com/zh-tw", "flagship": false, "confirmed": true, "note": "每年只辦一場（3月），12月的斯里蘭卡場次是另一個活動 SiGMA South Asia，不是 GGC"},
+    {"name": "BiS SiGMA South America 2027", "dateStart": "2027-04-05", "dateEnd": "2027-04-07", "location": "São Paulo, Brazil (Transamerica Expo Center)", "url": "https://sigma.world/summits/south-america/", "flagship": false, "confirmed": true},
+    {"name": "SBC Summit Europe 2027（原 SBC Summit Malta）", "dateStart": "2027-04-19", "dateEnd": "2027-04-21", "location": "Amsterdam, Netherlands (RAI Amsterdam)", "url": "https://sbcevents.com/sbc-summit-europe/", "flagship": true, "confirmed": true, "note": "2027 起由 SBC Summit Malta 改名並移師阿姆斯特丹"},
+    {"name": "SiGMA World（歐洲旗艦展）2027", "dateStart": "2027-05-01", "dateEnd": null, "dateLabel": "5月（確切日期待公布）", "location": "Rome, Italy (Fiera Roma)", "url": "https://sigma.world/summits/world/", "flagship": true, "confirmed": false},
+    {"name": "G2E Asia 2027", "dateStart": "2027-05-18", "dateEnd": "2027-05-20", "location": "Macau", "url": "https://www.g2easia.com/", "flagship": true, "confirmed": true},
+    {"name": "SiGMA Asia 2027", "dateStart": "2027-05-31", "dateEnd": "2027-06-03", "location": "Manila, Philippines", "url": "https://sigma.world/summits/asia/", "flagship": false, "confirmed": true},
+    {"name": "SBC Summit North America 2027", "dateStart": "2027-06-15", "dateEnd": "2027-06-17", "location": "Toronto, Canada (Metro Toronto Convention Centre)", "url": "https://sbcevents.com/sbc-summit-canada/", "flagship": false, "confirmed": true, "note": "原名 SBC Summit Canada 2027，官網已更名，整合美加市場"},
+    {"name": "Affiliate World Europe 2027", "dateStart": "2027-07-01", "dateEnd": null, "dateLabel": "7月（確切日期待公布）", "location": "地點待公布（2026 年於布達佩斯）", "url": "https://affiliateworldconferences.com/europe", "flagship": false, "confirmed": false},
+    {"name": "iGB L!VE 2027", "dateStart": "2027-07-14", "dateEnd": "2027-07-15", "location": "Amsterdam, Netherlands (RAI Amsterdam)", "url": "https://www.igblive.com/", "flagship": true, "confirmed": true},
+    {"name": "SBC Summit Latinoamérica 2027", "dateStart": "2027-09-01", "dateEnd": null, "dateLabel": "日期待公布", "location": "Fort Lauderdale, Florida, USA", "url": "https://sbcevents.com/sbc-summit-americas/", "flagship": false, "confirmed": false, "note": "原名 SBC Summit Americas 2027，官網已更名；日期官網仍為 TBA"},
+    {"name": "SiGMA North America 2027", "dateStart": "2027-09-01", "dateEnd": "2027-09-03", "location": "Mexico City, Mexico", "url": "https://sigma.world/summits/north-america/", "flagship": false, "confirmed": true},
+    {"name": "SBC Summit 2027（全球旗艦展）", "dateStart": "2027-09-21", "dateEnd": "2027-09-23", "location": "Lisbon, Portugal", "url": "https://sbcevents.com/sbc-summit/", "flagship": true, "confirmed": true},
+    {"name": "G2E 2027 Las Vegas", "dateStart": "2027-09-27", "dateEnd": "2027-09-30", "location": "Las Vegas, USA", "url": "https://www.globalgamingexpo.com/", "flagship": true, "confirmed": true},
+    {"name": "SiGMA Europe Malta 2027", "dateStart": "2027-11-08", "dateEnd": "2027-11-10", "location": "St. Julian's, Malta (Intercontinental Arena Conference Centre)", "url": "https://sigma.world/summits/europe/", "flagship": false, "confirmed": true, "note": "與 SBC Summit Europe（阿姆斯特丹）是兩個不同活動"},
+    {"name": "SiGMA South Asia 2027", "dateStart": "2027-11-29", "dateEnd": null, "dateLabel": "11-12月（確切日期待官網公布）", "location": "Colombo, Sri Lanka", "url": "https://sigma.world/summits/south-asia/", "flagship": false, "confirmed": false, "note": "2027 年度尚未正式公布，比照往例（2026 場次為 11/30–12/2）預估"}
   ];
 
   var state = { flagshipOnly: false, hidePast: true, query: "" };
